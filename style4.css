@@ -1,0 +1,26 @@
+
+body {
+    font-family: Arial;
+    background-color: lightyellow;
+    text-align: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 15px;
+    padding: 20px;
+}
+
+.box {
+    background-color: orange;
+    padding: 50px;
+    font-size: 20px;
+    border: 2px solid black;
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        grid-template-columns: auto auto;
+    }
+}
